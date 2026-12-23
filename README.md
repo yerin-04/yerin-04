@@ -71,32 +71,39 @@
   차량별 최적 경로를 추천해 화재 현장까지 가장 빠르게 안내하는 소방관 전용 내비게이션 <br>
   <p>
     <a href="https://github.com/yerin-04/FiretruckNav">
-      <img src="https://img.shields.io/badge/Frontend-FiretruckNav-blue?style=for-the-badge&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub-FiretruckNav-blue?style=for-the-badge&logo=github&logoColor=white" />
     </a>
-    <a href="https://github.com/yerin-04/FiretruckNav_BE">
-      <img src="https://img.shields.io/badge/Backend-FiretruckNav__BE-2E8B57?style=for-the-badge&logo=github&logoColor=white" />
+  </p>
+
+  <span style="font-size: 36px;">**Workflower - 2026 SUMTECH 랄프톤 장려상 🏆**</span><br>
+  회의 내용을 업무로 정리해 할당하고 결과까지 검수하는 협업 AI 에이전트 <br>
+  <p>
+    <a href="https://github.com/yerin-04/luckyseven">
+      <img src="https://img.shields.io/badge/GitHub-luckyseven-6C5CE7?style=for-the-badge&logo=github&logoColor=white" />
     </a>
   </p>
 
   <span style="font-size: 36px;">**MoneyMate - 캡스톤 디자인(1)**</span><br>
   오늘의 뉴스로 배우는 주식 개념 학습 서비스 <br>
   <p>
-    <a href=" ">
-      <img src="https://img.shields.io/badge/Frontend-FiretruckNav-blue?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-    <a href="https://github.com/yerin-04/FiretruckNav_BE">
-      <img src="https://img.shields.io/badge/Backend-FiretruckNav__BE-2E8B57?style=for-the-badge&logo=github&logoColor=white" />
+    <a href="https://github.com/yerin-04/moneymate">
+      <img src="https://img.shields.io/badge/GitHub-moneymate-F2A900?style=for-the-badge&logo=github&logoColor=white" />
     </a>
   </p>
 
-  <span style="font-size: 36px;">**소방로**</span><br>
-  차량별 최적 경로를 추천해 화재 현장까지 가장 빠르게 안내하는 소방관 전용 내비게이션 <br>
+  <span style="font-size: 36px;">**YearBook**</span><br>
+  월마다 고른 사진과 짧은 글로 한 해를 돌아보는 연말 결산 웹앱 <br>
   <p>
-    <a href="https://github.com/yerin-04/FiretruckNav">
-      <img src="https://img.shields.io/badge/Frontend-FiretruckNav-blue?style=for-the-badge&logo=github&logoColor=white" />
+    <a href="https://github.com/yerin-04/YearBook">
+      <img src="https://img.shields.io/badge/GitHub-YearBook-8D6E63?style=for-the-badge&logo=github&logoColor=white" />
     </a>
-    <a href="https://github.com/yerin-04/FiretruckNav_BE">
-      <img src="https://img.shields.io/badge/Backend-FiretruckNav__BE-2E8B57?style=for-the-badge&logo=github&logoColor=white" />
+  </p>
+
+  <span style="font-size: 36px;">**HBD펀딩**</span><br>
+  갖고 싶은 생일 선물을 친구들과 조금씩 모아 완성하는 펀딩 웹사이트 <br>
+  <p>
+    <a href="https://github.com/yerin-04/HBDFunding">
+      <img src="https://img.shields.io/badge/GitHub-HBDFunding-FF6F91?style=for-the-badge&logo=github&logoColor=white" />
     </a>
   </p>
 </div>
