@@ -73,7 +73,7 @@
     <a href="https://github.com/yerin-04/FiretruckNav">
       <img src="https://img.shields.io/badge/GitHub-FiretruckNav-blue?style=for-the-badge&logo=github&logoColor=white" />
     </a>
-  </p>
+  </p><br>
 
   <span style="font-size: 36px;">**Workflower - 2026 SUMTECH 랄프톤 장려상 🏆**</span><br>
   회의 내용을 업무로 정리해 할당하고 결과까지 검수하는 협업 AI 에이전트 <br>
@@ -82,7 +82,8 @@
       <img src="https://img.shields.io/badge/GitHub-luckyseven-6C5CE7?style=for-the-badge&logo=github&logoColor=white" />
     </a>
   </p>
-
+  <br>
+  
   <span style="font-size: 36px;">**MoneyMate - 캡스톤 디자인(1)**</span><br>
   오늘의 뉴스로 배우는 주식 개념 학습 서비스 <br>
   <p>
@@ -90,7 +91,8 @@
       <img src="https://img.shields.io/badge/GitHub-moneymate-F2A900?style=for-the-badge&logo=github&logoColor=white" />
     </a>
   </p>
-
+  <br><br>
+  
   <span style="font-size: 36px;">**YearBook**</span><br>
   월마다 고른 사진과 짧은 글로 한 해를 돌아보는 연말 결산 웹앱 <br>
   <p>
