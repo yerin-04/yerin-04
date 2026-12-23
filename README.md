@@ -77,5 +77,27 @@
       <img src="https://img.shields.io/badge/Backend-FiretruckNav__BE-2E8B57?style=for-the-badge&logo=github&logoColor=white" />
     </a>
   </p>
+
+  <span style="font-size: 36px;">**MoneyMate - 캡스톤 디자인(1)**</span><br>
+  오늘의 뉴스로 배우는 주식 개념 학습 서비스 <br>
+  <p>
+    <a href=" ">
+      <img src="https://img.shields.io/badge/Frontend-FiretruckNav-blue?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+    <a href="https://github.com/yerin-04/FiretruckNav_BE">
+      <img src="https://img.shields.io/badge/Backend-FiretruckNav__BE-2E8B57?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+  </p>
+
+  <span style="font-size: 36px;">**소방로**</span><br>
+  차량별 최적 경로를 추천해 화재 현장까지 가장 빠르게 안내하는 소방관 전용 내비게이션 <br>
+  <p>
+    <a href="https://github.com/yerin-04/FiretruckNav">
+      <img src="https://img.shields.io/badge/Frontend-FiretruckNav-blue?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+    <a href="https://github.com/yerin-04/FiretruckNav_BE">
+      <img src="https://img.shields.io/badge/Backend-FiretruckNav__BE-2E8B57?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+  </p>
 </div>
 <br><br><br><br>
